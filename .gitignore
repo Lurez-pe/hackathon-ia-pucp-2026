@@ -1,0 +1,20 @@
+# Datos y envíos (no subir al repo)
+*.npz
+*.csv
+*.zip
+data/
+submissions/
+
+# Checkpoints y modelos
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
